@@ -1,4 +1,4 @@
-DT42 trainer library and application
+DT42 dyda library and application
 
 
 **Build Wheel Package**
